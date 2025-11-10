@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python - Guia Completo</title>
+    <link rel="stylesheet" href="css/libs/materialize.min.css">
+    <link rel="stylesheet" href="css/libs/google-fonts.css">
+    <link rel="stylesheet" href="css/python-styles.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <div class="hero-section">
+        <div class="container">
+            <div class="hero-content center">
+                <h1 class="hero-title">Python</h1>
+                <p class="hero-subtitle">A linguagem de programação mais versátil e amigável do mundo</p>
+                <a href="#introducao" class="btn-large waves-effect waves-light python-btn">Começar a Aprender</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Introdução -->
+    <section id="introducao" class="section-content">
+        <div class="container">
+            <h2 class="section-title center">O que é Python?</h2>
+            <div class="row">
+                <div class="col s12 m10 offset-m1">
+                    <p class="flow-text">
+                        Python é uma linguagem de programação de alto nível, interpretada e de propósito geral. 
+                        Criada por Guido van Rossum e lançada em 1991, Python enfatiza a legibilidade do código 
+                        e permite que programadores expressem conceitos em menos linhas de código do que seria 
+                        possível em linguagens como C++ ou Java.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Características -->
+    <section class="section-features">
+        <div class="container">
+            <h2 class="section-title center white-text">Por que escolher Python?</h2>
+            <div class="row">
+                <div class="col s12 m6 l4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="material-icons">code</i>
+                        </div>
+                        <h5>Sintaxe Simples</h5>
+                        <p>Código limpo e legível que se assemelha ao inglês, facilitando o aprendizado e a manutenção.</p>
+                    </div>
+                </div>
+                <div class="col s12 m6 l4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="material-icons">extension</i>
+                        </div>
+                        <h5>Versátil</h5>
+                        <p>Use para web, ciência de dados, IA, automação, jogos e muito mais.</p>
+                    </div>
+                </div>
+                <div class="col s12 m6 l4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="material-icons">group</i>
+                        </div>
+                        <h5>Comunidade Ativa</h5>
+                        <p>Milhões de desenvolvedores e milhares de bibliotecas disponíveis gratuitamente.</p>
+                    </div>
+                </div>
+                <div class="col s12 m6 l4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="material-icons">devices</i>
+                        </div>
+                        <h5>Multiplataforma</h5>
+                        <p>Funciona em Windows, Mac, Linux e diversos outros sistemas operacionais.</p>
+                    </div>
+                </div>
+                <div class="col s12 m6 l4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="material-icons">speed</i>
+                        </div>
+                        <h5>Produtivo</h5>
+                        <p>Desenvolva aplicações rapidamente com menos código e mais eficiência.</p>
+                    </div>
+                </div>
+                <div class="col s12 m6 l4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="material-icons">school</i>
+                        </div>
+                        <h5>Fácil de Aprender</h5>
+                        <p>Ideal para iniciantes, mas poderoso o suficiente para especialistas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sintaxe Básica -->
+    <section class="section-content">
+        <div class="container">
+            <h2 class="section-title center">Sintaxe Básica</h2>
+            <div class="row">
+                <div class="col s12 m10 offset-m1">
+                    <h5>Hello World</h5>
+                    <p>O programa mais simples em Python:</p>
+                    <div class="code-block">
+                        <pre><code>print("Olá, Mundo!")</code></pre>
+                    </div>
+
+                    <h5>Variáveis e Tipos de Dados</h5>
+                    <p>Python é dinamicamente tipado - não precisa declarar tipos:</p>
+                    <div class="code-block">
+                        <pre><code># Números
+idade = 25
+altura = 1.75
+
+# Strings
+nome = "Maria"
+sobrenome = 'Silva'
+
+# Booleanos
+ativo = True
+verificado = False
+
+# Listas
+frutas = ["maçã", "banana", "laranja"]
+
+# Dicionários
+pessoa = {
+    "nome": "João",
+    "idade": 30,
+    "cidade": "São Paulo"
+}</code></pre>
+                    </div>
+
+                    <h5>Estruturas de Controle</h5>
+                    <p>Condicionais e loops são simples e intuitivos:</p>
+                    <div class="code-block">
+                        <pre><code># Condicional
+if idade >= 18:
+    print("Maior de idade")
+else:
+    print("Menor de idade")
+
+# Loop for
+for fruta in frutas:
+    print(fruta)
+
+# Loop while
+contador = 0
+while contador < 5:
+    print(contador)
+    contador += 1</code></pre>
+                    </div>
+
+                    <h5>Funções</h5>
+                    <p>Defina funções reutilizáveis facilmente:</p>
+                    <div class="code-block">
+                        <pre><code>def saudacao(nome):
+    return f"Olá, {nome}!"
+
+def calcular_area_retangulo(largura, altura):
+    return largura * altura
+
+# Usando as funções
+mensagem = saudacao("Ana")
+area = calcular_area_retangulo(5, 3)
+print(mensagem)  # Olá, Ana!
+print(area)      # 15</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Casos de Uso -->
+    <section class="section-usecases">
+        <div class="container">
+            <h2 class="section-title center">Onde Python é Usado?</h2>
+            <div class="row">
+                <div class="col s12 m6">
+                    <div class="usecase-card">
+                        <h5><i class="material-icons left">web</i>Desenvolvimento Web</h5>
+                        <p>Frameworks como Django e Flask permitem criar aplicações web robustas e escaláveis.</p>
+                        <div class="chip">Django</div>
+                        <div class="chip">Flask</div>
+                        <div class="chip">FastAPI</div>
+                    </div>
+                </div>
+                <div class="col s12 m6">
+                    <div class="usecase-card">
+                        <h5><i class="material-icons left">analytics</i>Ciência de Dados</h5>
+                        <p>Análise de dados, visualização e estatística com bibliotecas poderosas.</p>
+                        <div class="chip">Pandas</div>
+                        <div class="chip">NumPy</div>
+                        <div class="chip">Matplotlib</div>
+                    </div>
+                </div>
+                <div class="col s12 m6">
+                    <div class="usecase-card">
+                        <h5><i class="material-icons left">psychology</i>Inteligência Artificial</h5>
+                        <p>Machine Learning e Deep Learning com frameworks líderes de mercado.</p>
+                        <div class="chip">TensorFlow</div>
+                        <div class="chip">PyTorch</div>
+                        <div class="chip">Scikit-learn</div>
+                    </div>
+                </div>
+                <div class="col s12 m6">
+                    <div class="usecase-card">
+                        <h5><i class="material-icons left">settings</i>Automação</h5>
+                        <p>Automatize tarefas repetitivas, scripts e processos do sistema.</p>
+                        <div class="chip">Selenium</div>
+                        <div class="chip">Beautiful Soup</div>
+                        <div class="chip">Requests</div>
+                    </div>
+                </div>
+                <div class="col s12 m6">
+                    <div class="usecase-card">
+                        <h5><i class="material-icons left">videogame_asset</i>Desenvolvimento de Jogos</h5>
+                        <p>Crie jogos 2D e protótipos rapidamente.</p>
+                        <div class="chip">Pygame</div>
+                        <div class="chip">Panda3D</div>
+                    </div>
+                </div>
+                <div class="col s12 m6">
+                    <div class="usecase-card">
+                        <h5><i class="material-icons left">desktop_windows</i>Aplicações Desktop</h5>
+                        <p>Desenvolva interfaces gráficas multiplataforma.</p>
+                        <div class="chip">Tkinter</div>
+                        <div class="chip">PyQt</div>
+                        <div class="chip">Kivy</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Como Começar -->
+    <section class="section-content">
+        <div class="container">
+            <h2 class="section-title center">Como Começar</h2>
+            <div class="row">
+                <div class="col s12 m10 offset-m1">
+                    <div class="steps">
+                        <div class="step-item">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h5>Instale o Python</h5>
+                                <p>Baixe a versão mais recente do Python em <a href="https://www.python.org" target="_blank">python.org</a>. 
+                                A instalação é simples e rápida em qualquer sistema operacional.</p>
+                            </div>
+                        </div>
+                        <div class="step-item">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h5>Escolha um Editor</h5>
+                                <p>Use editores como VS Code, PyCharm, Sublime Text ou até mesmo o IDLE que vem com Python. 
+                                Para iniciantes, recomendamos o VS Code com a extensão Python.</p>
+                            </div>
+                        </div>
+                        <div class="step-item">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h5>Escreva seu Primeiro Programa</h5>
+                                <p>Crie um arquivo <code>hello.py</code> e escreva seu primeiro código. 
+                                Execute-o no terminal com <code>python hello.py</code>.</p>
+                            </div>
+                        </div>
+                        <div class="step-item">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <h5>Pratique e Aprenda</h5>
+                                <p>Explore tutoriais online, faça cursos, resolva desafios em plataformas como 
+                                HackerRank, LeetCode ou Exercism. A prática é essencial!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recursos -->
+    <section class="section-resources">
+        <div class="container">
+            <h2 class="section-title center white-text">Recursos para Aprender</h2>
+            <div class="row">
+                <div class="col s12 m6 l3">
+                    <div class="resource-card">
+                        <i class="material-icons">book</i>
+                        <h6>Documentação Oficial</h6>
+                        <p>Guia completo e referência da linguagem</p>
+                    </div>
+                </div>
+                <div class="col s12 m6 l3">
+                    <div class="resource-card">
+                        <i class="material-icons">video_library</i>
+                        <h6>Tutoriais em Vídeo</h6>
+                        <p>Aprenda visualmente com cursos online</p>
+                    </div>
+                </div>
+                <div class="col s12 m6 l3">
+                    <div class="resource-card">
+                        <i class="material-icons">forum</i>
+                        <h6>Comunidades</h6>
+                        <p>Stack Overflow, Reddit, Discord</p>
+                    </div>
+                </div>
+                <div class="col s12 m6 l3">
+                    <div class="resource-card">
+                        <i class="material-icons">emoji_events</i>
+                        <h6>Desafios</h6>
+                        <p>Pratique com exercícios e projetos</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="page-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col s12 center">
+                    <h5>Comece sua Jornada com Python Hoje!</h5>
+                    <p>Python é mais do que uma linguagem - é uma comunidade global de desenvolvedores apaixonados.</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            <div class="container center">
+                © 2025 Python Guide - Feito com Python e ❤️
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/jquery.js"></script>
+    <script>
+        // Smooth scroll para links internos
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
